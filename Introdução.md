@@ -1,0 +1,3 @@
+ Olá, estou traduzindo particularmente o jogo, como gosto de fazer essas coisas, casualmente pego algum projeto e faço a tradução.
+O jogo terá PT/BR quando for lançado por completo, infelizmente o jogo não tem suporte para á ã ão é ó ú í ç, fazendo que a descrição fique bugado sumindo algumas letras.
+ Os arquivos se encontram na pasta Steam\steamapps\common\Stoneshard. Caso queira testar, é só baixar uma copia dos arquivos daqui e fazer a substituição de todos os arquivos baixados. A tradução foi feita encima da tradução Inglês no jogo, então para deixar o jogo em PT/BR basta deixar selecionado a opção inglês no jogo.
